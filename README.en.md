@@ -37,9 +37,9 @@ These records reflect the author's understanding and reflections at different st
 | Category | Contents | Explore |
 | :--- | :--- | :--- |
 | **Undergraduate foundation courses** | Study notes and summaries from undergraduate foundation courses | [Read PDF →](<./all-本科基础课程记录.pdf>) |
-| **Computer science** | Algorithms, databases, computer organization experiments, automated operations, and the graduation project | [Browse →](<./cs(含毕设)/>) |
+| **Computer science** | Algorithms, Python study notes, databases, computer organization experiments, automated operations, and the graduation project | [Browse →](<./cs(含毕设)/>) |
 | **Network setup** | Enterprise network planning, network engineering practice, and public network experiments | [Browse →](<./cs(含毕设)/企业内网搭建+公网实验/>) |
-| **English learning** | High school vocabulary, CET preparation, and collected sentences and expressions | [Browse →](./en/) |
+| **English learning** | High school vocabulary, word roots and affixes, and collected sentences and expressions | [Browse →](./en/) |
 
 ## Directory Structure
 
@@ -54,6 +54,7 @@ These records reflect the author's understanding and reflections at different st
 ├── <a href="./cs(含毕设)/">cs(含毕设)/</a> (Computer Science, including Graduation Project)
 │   ├── <a href="./cs(含毕设)/cs-本科毕业设计.pdf">cs-本科毕业设计.pdf</a> (Undergraduate Graduation Project)
 │   ├── <a href="./cs(含毕设)/cs-算法总结.pdf">cs-算法总结.pdf</a> (Algorithm Notes)
+│   ├── <a href="./cs(含毕设)/cs-py.pdf">cs-py.pdf</a> (Python Tips and Notes)
 │   ├── <a href="./cs(含毕设)/cs-数据库.pdf">cs-数据库.pdf</a> (Database Practice Report)
 │   ├── <a href="./cs(含毕设)/cs-计组小实验.pdf">cs-计组小实验.pdf</a> (Computer Organization Lab Experiments)
 │   ├── <a href="./cs(含毕设)/cs-自动化运维.pdf">cs-自动化运维.pdf</a> (IT Operations Automation)
@@ -63,7 +64,7 @@ These records reflect the author's understanding and reflections at different st
 │       └── <a href="./cs(含毕设)/企业内网搭建+公网实验/cs-网络搭建实验2.pdf">cs-网络搭建实验2.pdf</a> (Network Setup Experiment 2)
 └── <a href="./en/">en/</a> (English Learning)
     ├── <a href="./en/en-3500.pdf">en-3500.pdf</a> (High School English Vocabulary)
-    ├── <a href="./en/en-CET.pdf">en-CET.pdf</a> (College English Test Preparation)
+    ├── <a href="./en/en-词根词缀整理.pdf">en-词根词缀整理.pdf</a> (Word Roots and Affixes)
     └── <a href="./en/en-句廊.pdf">en-句廊.pdf</a> (Sentence and Expression Collection)
 </pre>
 
